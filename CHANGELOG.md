@@ -1,5 +1,14 @@
 # Changelog
 
+## [v2.0.1](https://github.com/178inaba/atlio/compare/v2.0.0...v2.0.1) - 2026-12-24
+
+### Dependency updates
+- Bump golang.org/x/term from 0.47.0 to 0.48.0 by @dependabot[bot] in https://github.com/178inaba/atlio/pull/135
+- Bump golang.org/x/sys from 0.50.0 to 0.51.0 by @dependabot[bot] in https://github.com/178inaba/atlio/pull/138
+- Bump golangci/golangci-lint from v2.15.0 to v2.16.0 by @dependabot[bot] in https://github.com/178inaba/atlio/pull/139
+- Bump golang.org/x/term from 0.48.0 to 0.49.0 by @dependabot[bot] in https://github.com/178inaba/atlio/pull/140
+- Bump golang.org/x/text from 0.44.0 to 0.45.0 by @dependabot[bot] in https://github.com/178inaba/atlio/pull/141
+
 ## [v2.0.0](https://github.com/178inaba/atlio/compare/v1.1.0...v2.0.0) - 2026-11-15
 
 ### Changes
